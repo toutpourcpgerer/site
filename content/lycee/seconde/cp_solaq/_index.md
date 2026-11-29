@@ -111,4 +111,67 @@ hide_auto_list: true
 
 ## Chapitre 1.2 : Solutions aqueuses
 
-*À venir.*
+### Attendus pédagogiques
+
+<div style="font-size: 0.8em; line-height: 1.55; color: #4a5560;">
+
+💙 **Savoir**
+
+- Formule de calcul de la concentration en masse : \( c_m = \tfrac{m}{V} \)
+- Relation fondamentale de la dilution : \( c_{m,i} V_i = c_{m,f} V_f \)
+- Définir et caractériser la concentration maximale d'un soluté (aussi appelé solubilité).
+- Principe d'un dosage par étalonnage
+
+🔧 **Savoir-faire**
+
+- Identifier le soluté du solvant à partir de la composition ou du mode opératoire de préparation d'une solution.
+- Distinguer la masse volumique d'une solution et la concentration en masse d'un soluté au sein d'une solution.
+- Déterminer la valeur de la concentration en masse d'un soluté à partir du mode opératoire (dissolution ou dilution).
+- Exploiter une échelle de teinte ou une courbe d'étalonnage pour déterminer la concentration en masse d'un soluté.
+
+🧑‍🔬 **Savoir-faire expérimental**
+
+- Etudier la variabilité du volume mesuré par une pièce de verrerie par la mesure de masses.
+- Choisir et utiliser la verrerie adaptée pour préparer une solution par dissolution ou dilution.
+- Réaliser une dissolution et une dilution.
+- Construire une gamme d'étalonnage pour déterminer une concentration en masse.
+
+</div>
+
+### Exercices (Manuel physique-chimie 2de, Hatier 2019)
+
+<table class="exo-table">
+  <thead>
+    <tr>
+      <th class="col-diff">Difficulté</th>
+      <th class="col-exo">Exercice</th>
+      <th class="col-corr">Corrigé</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td class="theme" colspan="3">Préparation de solutions</td></tr>
+    <tr><td class="col-diff">☆</td><td class="col-exo">Exercice 11 page 39</td><td class="col-corr">—</td></tr>
+    <tr><td class="col-diff">★</td><td class="col-exo">Exercice 16 page 39</td><td class="col-corr">—</td></tr>
+    <tr><td class="theme" colspan="3">Dosage par étalonnage</td></tr>
+    <tr><td class="col-diff">★</td><td class="col-exo">Exercice 19 page 39</td><td class="col-corr">—</td></tr>
+    <tr><td class="col-diff">★★</td><td class="col-exo">Exercice 30 page 42</td><td class="col-corr">—</td></tr>
+    <tr><td class="col-diff">☆☆</td><td class="col-exo">Exercice 36 page 44</td><td class="col-corr">—</td></tr>
+        <tr><td class="col-diff">☆☆☆</td><td class="col-exo">Exercice 37 page 45</td><td class="col-corr">—</td></tr>
+    <tr><td class="theme" colspan="3">Bilan</td></tr>
+    <tr><td class="col-diff">★</td><td class="col-exo">Exercice 26 page 42</td><td class="col-corr">—</td></tr>
+    <tr><td class="col-diff">☆☆</td><td class="col-exo">Exercice 32 page 43</td><td class="col-corr">-</td></tr>
+  </tbody>
+</table>
+
+### Travaux pratiques
+
+<div class="poly-list">
+<div class="poly-card">
+  <div class="poly-card-body">
+    <h3 class="poly-card-title">TP5 : Détermination de la teneur en sucre du Coca-Cola</h3>
+    <p class="poly-card-note"></p>
+  </div>
+  <div class="poly-card-actions">
+    <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Soda.pdf" target="_blank" rel="noopener">Sujet</a>
+  </div>
+</div>
