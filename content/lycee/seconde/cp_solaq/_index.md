@@ -117,8 +117,8 @@ hide_auto_list: true
 
 💙 **Savoir**
 
-- Formule de calcul de la concentration en masse : \( c_m = \tfrac{m}{V} \)
-- Relation fondamentale de la dilution : \( c_{m,i} V_i = c_{m,f} V_f \)
+- Formule de calcul de la concentration en masse : \\( c_m = \\tfrac{m}{V} \\)
+- Relation fondamentale de la dilution : \\( c_{m,i} V_i = c_{m,f} V_f \\)
 - Définir et caractériser la concentration maximale d'un soluté (aussi appelé solubilité).
 - Principe d'un dosage par étalonnage
 
