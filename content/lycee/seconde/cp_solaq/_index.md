@@ -187,11 +187,11 @@ hide_auto_list: true
 
   <div class="poly-card">
   <div class="poly-card-body">
-    <h3 class="poly-card-title">TP7 : </h3>
+    <h3 class="poly-card-title">TP7 : Incertitudes sur le volume d'une fiole jaugée</h3>
     <p class="poly-card-note"></p>
   </div>
   <div class="poly-card-actions">
     <a class="btn-gold" href="/lycee/seconde/cp_solaq/Incertitudes.pdf" target="_blank" rel="noopener">Fiche Incertitudes</a>
-    <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Soda.pdf" target="_blank" rel="noopener">Sujet</a>
+    <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Inc.pdf" target="_blank" rel="noopener">Sujet</a>
   </div>
 </div>
