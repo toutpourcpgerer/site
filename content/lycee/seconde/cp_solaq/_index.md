@@ -166,6 +166,7 @@ hide_auto_list: true
 ### Travaux pratiques
 
 <div class="poly-list">
+  
 <div class="poly-card">
   <div class="poly-card-body">
     <h3 class="poly-card-title">TP5 : Détermination de la teneur en sucre du Coca-Cola</h3>
@@ -175,6 +176,7 @@ hide_auto_list: true
     <a class="btn-gold" href="/lycee/seconde/cp_solaq/Fiche_DilutionDissolution_A_ordonner.docx" target="_blank" rel="noopener">Fiche Dilution/Dissolution</a>
     <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Soda.pdf" target="_blank" rel="noopener">Sujet</a>
   </div>
+</div>
 
 <div class="poly-card">
   <div class="poly-card-body">
@@ -184,8 +186,9 @@ hide_auto_list: true
   <div class="poly-card-actions">
     <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Dakin IA.pdf" target="_blank" rel="noopener">Sujet</a>
   </div>
+</div>
 
-  <div class="poly-card">
+<div class="poly-card">
   <div class="poly-card-body">
     <h3 class="poly-card-title">TP7 : Incertitudes sur le volume d'une fiole jaugée</h3>
     <p class="poly-card-note"></p>
@@ -194,4 +197,6 @@ hide_auto_list: true
     <a class="btn-gold" href="/lycee/seconde/cp_solaq/Incertitudes.pdf" target="_blank" rel="noopener">Fiche Incertitudes</a>
     <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Inc.pdf" target="_blank" rel="noopener">Sujet</a>
   </div>
+</div>
+
 </div>
