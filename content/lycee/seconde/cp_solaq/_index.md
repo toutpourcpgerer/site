@@ -172,6 +172,26 @@ hide_auto_list: true
     <p class="poly-card-note"></p>
   </div>
   <div class="poly-card-actions">
+    <a class="btn-gold" href="/lycee/seconde/cp_solaq/Fiche_DilutionDissolution_A_ordonner.docx" target="_blank" rel="noopener">Fiche Dilution/Dissolution</a>
+    <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Soda.pdf" target="_blank" rel="noopener">Sujet</a>
+  </div>
+
+<div class="poly-card">
+  <div class="poly-card-body">
+    <h3 class="poly-card-title">TP6 : Dosage par étalonnage de l'eau de Dakin assisté par IA</h3>
+    <p class="poly-card-note"></p>
+  </div>
+  <div class="poly-card-actions">
+    <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Dakin IA.pdf" target="_blank" rel="noopener">Sujet</a>
+  </div>
+
+  <div class="poly-card">
+  <div class="poly-card-body">
+    <h3 class="poly-card-title">TP7 : </h3>
+    <p class="poly-card-note"></p>
+  </div>
+  <div class="poly-card-actions">
+    <a class="btn-gold" href="/lycee/seconde/cp_solaq/Incertitudes.pdf" target="_blank" rel="noopener">Fiche Incertitudes</a>
     <a class="btn-vert" href="/lycee/seconde/cp_solaq/TP Soda.pdf" target="_blank" rel="noopener">Sujet</a>
   </div>
 </div>
