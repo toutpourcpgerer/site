@@ -127,16 +127,69 @@ hide_auto_list: true
   <div class="tp-row-main">
     <h3>TP6 : Sujet type oral</h3>
     <ul>
-      <li>Surprise</li>
+      <li>Synthèse de l'acétate de linalyle (ester de lavande)</li>
+      <li>Dosage d'un vinaigre commercial (indicateur coloré)</li>
     </ul>
   </div>
-  <div class="tp-dates">5/12 - 12/12 - 19/12</div>
+  <div class="tp-dates">
+    <a class="btn-gris" href="/chimie/spe/travaux-pratiques/annee-impaire/TP6_Barème.pdf" target="_blank" rel="noopener">Barème</a>
+  </div>
+  <div class="tp-col-sujet">
+    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP6.pdf" target="_blank" rel="noopener">Sujet TP6</a>
+  </div>
+  <div class="tp-col-corrige">
+    <a class="btn-blue" href="/chimie/spe/travaux-pratiques/annee-impaire/TP6_Corr.pdf" target="_blank" rel="noopener">Correction TP6</a>
+  </div>
+</div>
+
+<div class="tp-row">
+  <div class="tp-row-main">
+    <h3>TP7 : Autour du citron</h3>
+    <ul>
+      <li>Dosage de l'acide citrique dans le Pulco</li>
+      <li>Tosylation du beta-citronellol (mécanochimie)</li>
+      <li>OU Synthèse de la DHPM par mécanochimie</li>
+    </ul>
+  </div>
+  <div class="tp-dates">9/01 - 16/01</div>
   <div class="tp-col-sujet">
   </div>
   <div class="tp-col-corrige">
   </div>
 </div>
 
+<div class="tp-row">
+  <div class="tp-row-main">
+    <h3>TP8 : Les produits laitiers ne sont plus mes amis (TP n°221 Mines-Ponts)</h3>
+    <ul>
+      <li>Dosage des ions chlorure du lait par la méthode des ajouts dosés</li>
+      <li>Dosage des ions calcium dans le lait par complexométrie (EDTA)</li>
+      <li>Dosage de l'indice d'iode d'un beurre (Wijs et iodométrie)</li>
+      <li>Calorimétrie : valeur en eau et enthalpie de dissolution de \ce{CaCl2}</li>
+    </ul>
+  </div>
+  <div class="tp-dates">23/01 - 30/01</div>
+  <div class="tp-col-sujet">
+  </div>
+  <div class="tp-col-corrige">
+  </div>
+</div>
+
+<div class="tp-row">
+  <div class="tp-row-main">
+    <h3>TP9 : Problème d'industriel : séparation puis synthèse</h3>
+    <ul>
+      <li>Séparation éthanol-butanol</li>
+      <li>Synthèse du benzoate de butyle</li>
+      <li>Calorimétrie</li>
+    </ul>
+  </div>
+  <div class="tp-dates">6/02 - 13/02</div>
+  <div class="tp-col-sujet">
+  </div>
+  <div class="tp-col-corrige">
+  </div>
+</div>
 
 
 ## Annales de travaux pratiques 
