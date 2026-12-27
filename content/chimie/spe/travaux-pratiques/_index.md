@@ -182,12 +182,12 @@ hide_auto_list: true
     <ul>
       <li>Séparation éthanol-butanol</li>
       <li>Synthèse du benzoate de butyle</li>
-      <li>Calorimétrie</li>
+      <li>Calorimétrie du chlorure d'ammonium</li>
     </ul>
   </div>
   <div class="tp-dates">6/02 - 13/02</div>
   <div class="tp-col-sujet">
-    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP7.pdf" target="_blank" rel="noopener">Sujet TP9</a>
+    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP9.pdf" target="_blank" rel="noopener">Sujet TP9</a>
   </div>
   <div class="tp-col-corrige">
   </div>
