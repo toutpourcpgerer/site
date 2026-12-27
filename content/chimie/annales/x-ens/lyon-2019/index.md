@@ -1,7 +1,7 @@
 ---
 title: "Lyon PC 2019"
 note: 4
-sujet: "Lyon_2018.pdf"
+sujet: "Lyon_2019.pdf"
 correction: "Lyon_2019_Corr.pdf"
 ---
 
