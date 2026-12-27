@@ -146,15 +146,14 @@ hide_auto_list: true
   <div class="tp-row-main">
     <h3>TP7 : Autour du citron</h3>
     <ul>
-      <li>Dosage de l'acide citrique dans le Pulco</li>
+      <li>Dosage de l'acide citrique dans le Pulco (<a href="/chimie/spe/travaux-pratiques/annee-impaire/C_Pulco.py">Lien du code Python</a>)</li>
       <li>Tosylation du beta-citronellol (mécanochimie)</li>
       <li>OU Synthèse de la DHPM par mécanochimie</li>
     </ul>
   </div>
   <div class="tp-dates">9/01 - 16/01</div>
   <div class="tp-col-sujet">
-  </div>
-  <div class="tp-col-corrige">
+    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP7.pdf" target="_blank" rel="noopener">Sujet TP7</a>
   </div>
 </div>
 
@@ -170,8 +169,10 @@ hide_auto_list: true
   </div>
   <div class="tp-dates">23/01 - 30/01</div>
   <div class="tp-col-sujet">
+    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP7.pdf" target="_blank" rel="noopener">Sujet TP7</a>
   </div>
   <div class="tp-col-corrige">
+    <a class="btn-gris" href="/chimie/spe/travaux-pratiques/annee-impaire/TP7.pdf" target="_blank" rel="noopener">Code Python TP8</a>
   </div>
 </div>
 
@@ -186,6 +187,7 @@ hide_auto_list: true
   </div>
   <div class="tp-dates">6/02 - 13/02</div>
   <div class="tp-col-sujet">
+    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP7.pdf" target="_blank" rel="noopener">Sujet TP9</a>
   </div>
   <div class="tp-col-corrige">
   </div>
