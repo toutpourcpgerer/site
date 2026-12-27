@@ -166,13 +166,13 @@ hide_auto_list: true
       <li>Dosage de l'indice d'iode d'un beurre (Wijs et iodométrie)</li>
       <li>Calorimétrie : valeur en eau et enthalpie de dissolution de \ce{CaCl2}</li>
     </ul>
+    <a href="/chimie/spe/travaux-pratiques/annee-impaire/C_ProdLait.py">Lien du code Python</a>
   </div>
   <div class="tp-dates">23/01 - 30/01</div>
   <div class="tp-col-sujet">
-    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP7.pdf" target="_blank" rel="noopener">Sujet TP7</a>
+    <a class="btn-vert" href="/chimie/spe/travaux-pratiques/annee-impaire/TP8.pdf" target="_blank" rel="noopener">Sujet TP8</a>
   </div>
   <div class="tp-col-corrige">
-    <a class="btn-gris" href="/chimie/spe/travaux-pratiques/annee-impaire/TP7.pdf" target="_blank" rel="noopener">Code Python TP8</a>
   </div>
 </div>
 
