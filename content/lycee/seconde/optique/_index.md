@@ -127,9 +127,12 @@ hide_auto_list: true
 
 ### Ressources pour réviser
 
-<ul>
-  <li></li>
-</ul>
+<div style="font-size: 0.88em; color: #5c6871;">
+
+- [Animation réflexion et réfraction](https://warm-shortbread-386b2a.netlify.app/)
+- [Cours interactif sur les deux chapitres](https://fabiengoudemand.forge.apps.education.fr/physique-chimie/ressources/seconde/cours/optique.html)
+
+</div>
 
 
 ## Chapitre Signaux 3 : Image d'une lentille mince convergente
@@ -154,5 +157,13 @@ hide_auto_list: true
 
 - Réaliser des mesures sur un banc d'optique
 - Produire et caractériser l'image réelle d'un objet plan réel formée par une lentille mince convergente.
+
+</div>
+
+### Ressources pour réviser
+
+<div style="font-size: 0.88em; color: #5c6871;">
+
+- [Animation objet d'une lentille](https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics_all.html?locale=fr)
 
 </div>
