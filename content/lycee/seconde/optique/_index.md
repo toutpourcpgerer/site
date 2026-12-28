@@ -4,6 +4,8 @@ description: "Ressources pour le chapitre sur l'optique de classe de 2nde"
 hide_auto_list: true
 ---
 
+## Polycopiés de cours
+
 <div class="poly-list">
 <div class="poly-card">
   <div class="poly-card-body">
@@ -32,7 +34,9 @@ hide_auto_list: true
 </div>
 </div>
 
-### Attendus pédagogiques (chapitre Signaux 2)
+## Chapitre Signaux 2 : Emission et propagation de la lumière
+
+### Attendus pédagogiques
 
 <div style="font-size: 0.8em; line-height: 1.55; color: #4a5560;">
 
@@ -121,8 +125,16 @@ hide_auto_list: true
 </div>
 </div>
 
+### Ressources pour réviser
 
-### Attendus pédagogiques (chapitre Signaux 3)
+<ul>
+  <li></li>
+</ul>
+
+
+## Chapitre Signaux 3 : Image d'une lentille mince convergente
+
+### Attendus pédagogiques
 
 <div style="font-size: 0.8em; line-height: 1.55; color: #4a5560;">
 
