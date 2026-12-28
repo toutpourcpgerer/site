@@ -30,13 +30,21 @@ hide_auto_list: true
 
 <div class="poly-card">
   <div class="poly-card-body">
-    <h3 class="poly-card-title">Chapitre 3.1 : Emission et perception d'un signal sonore</h3>
+    <h3 class="poly-card-title">Chapitre Signaux 1 : Emission et perception d'un signal sonore</h3>
   </div>
   <div class="poly-card-actions">
     <a class="btn-gold" href="/lycee/seconde/son/">Ressources chapitre</a>
   </div>
 </div>
 
+<div class="poly-card">
+  <div class="poly-card-body">
+    <h3 class="poly-card-title">Chapitre Signaux 2 & 3 : Vision et image</h3>
+  </div>
+  <div class="poly-card-actions">
+    <a class="btn-gold" href="/lycee/seconde/optique/">Ressources chapitre</a>
+  </div>
+</div>
 
 </div>
 
