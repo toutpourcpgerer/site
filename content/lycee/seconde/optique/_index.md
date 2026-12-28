@@ -102,29 +102,6 @@ hide_auto_list: true
   </tbody>
 </table>
 
-### Travaux pratiques
-
-<div class="poly-list">
-<div class="poly-card">
-  <div class="poly-card-body">
-    <h3 class="poly-card-title">TP3 : Mesure de la vitesse du son</h3>
-    <p class="poly-card-note"></p>
-  </div>
-  <div class="poly-card-actions">
-    <a class="btn-vert" href="/lycee/seconde/son/TP_C_son.pdf" target="_blank" rel="noopener">Sujet</a>
-  </div>
-</div>
-
-<div class="poly-card">
-  <div class="poly-card-body">
-    <h3 class="poly-card-title">TP4 : Perception du son</h3>
-  </div>
-  <div class="poly-card-actions">
-    <a class="btn-vert" href="/lycee/seconde/son/TP_PercepSon_Distanciel.pdf" target="_blank" rel="noopener">Sujet</a>
-  </div>
-</div>
-</div>
-
 ### Ressources pour réviser
 
 <div style="font-size: 0.88em; color: #5c6871;">
@@ -166,4 +143,27 @@ hide_auto_list: true
 
 - [Animation objet d'une lentille](https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics_all.html?locale=fr)
 
+</div>
+
+## Travaux pratiques
+
+<div class="poly-list">
+<div class="poly-card">
+  <div class="poly-card-body">
+    <h3 class="poly-card-title">TP9 : </h3>
+    <p class="poly-card-note"></p>
+  </div>
+  <div class="poly-card-actions">
+    <a class="btn-vert" href="/lycee/seconde/son/TP_C_son.pdf" target="_blank" rel="noopener">Sujet</a>
+  </div>
+</div>
+
+<div class="poly-card">
+  <div class="poly-card-body">
+    <h3 class="poly-card-title">TP4 : Perception du son</h3>
+  </div>
+  <div class="poly-card-actions">
+    <a class="btn-vert" href="/lycee/seconde/son/TP_PercepSon_Distanciel.pdf" target="_blank" rel="noopener">Sujet</a>
+  </div>
+</div>
 </div>
