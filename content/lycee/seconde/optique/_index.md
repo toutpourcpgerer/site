@@ -7,20 +7,32 @@ hide_auto_list: true
 <div class="poly-list">
 <div class="poly-card">
   <div class="poly-card-body">
-    <h3 class="poly-card-title">Cours chapitres Signaux 2 à 4</h3>
+    <h3 class="poly-card-title">Cours chapitre Signaux 2</h3>
     <ul>
-      <li>Signaux 2 : Propagation de la lumière</li>
-      <li>Signaux 3 : Les spectres d'émissions</li>
-      <li>Signaux 4 : Lentilles convergentes et oeil</li>
+      <li>Lois de Snell-Descartes</li>
+      <li>Spectres d'émission de la lumière</li>
     </ul>
   </div>
   <div class="poly-card-actions">
     <a class="btn-gold" href="/lycee/seconde/optique/Chap_Optique_Elèves.pdf" target="_blank" rel="noopener">Cours complété</a>
   </div>
 </div>
+
+<div class="poly-card">
+  <div class="poly-card-body">
+    <h3 class="poly-card-title">Cours chapitre Signaux 3</h3>
+    <ul>
+      <li>Lentilles convergentes</li>
+      <li>Modèle de l'oeil</li>
+    </ul>
+  </div>
+  <div class="poly-card-actions">
+    <a class="btn-gold" href="/lycee/seconde/optique/Chap_Lentilles_Elèves.pdf" target="_blank" rel="noopener">Cours complété</a>
+  </div>
+</div>
 </div>
 
-### Attendus pédagogiques
+### Attendus pédagogiques (chapitre Signaux 2)
 
 <div style="font-size: 0.8em; line-height: 1.55; color: #4a5560;">
 
@@ -104,8 +116,31 @@ hide_auto_list: true
     <h3 class="poly-card-title">TP4 : Perception du son</h3>
   </div>
   <div class="poly-card-actions">
-    <a class="btn-gold" href="https://drive.google.com/drive/folders/1T627xMFTouF009BgQ0Iy4yIexDMB9J68?usp=drive_link" target="_blank" rel="noopener">Ressources</a>
     <a class="btn-vert" href="/lycee/seconde/son/TP_PercepSon_Distanciel.pdf" target="_blank" rel="noopener">Sujet</a>
   </div>
 </div>
+</div>
+
+
+### Attendus pédagogiques (chapitre Signaux 3)
+
+<div style="font-size: 0.8em; line-height: 1.55; color: #4a5560;">
+
+💙 **Savoir**
+
+- Représentation d'une lentille convergente et position des foyers objet et image
+- Caractérisation des foyers d'une lentille mince convergente à l'aide du modèle du rayon lumineux.
+- Définition du grandissement
+- Modélisation de l'oeil par une lentille convergente de distance focale ajustable.
+
+🔧 **Savoir-faire**
+
+- Utiliser le modèle du rayon lumineux pour déterminer graphiquement la position, la taille et le sens de l'image réelle donnée par une lentille mince convergente.
+- Déterminer géométriquement un grandissement.
+
+🧑‍🔬 **Savoir-faire expérimental**
+
+- Réaliser des mesures sur un banc d'optique
+- Produire et caractériser l'image réelle d'un objet plan réel formée par une lentille mince convergente.
+
 </div>
